@@ -661,6 +661,10 @@ class shakespeareParser(Parser):
     def _character_(self):  # noqa
         with self._choice():
             with self._option():
+                self._token("Bui")
+            with self._option():
+                self._token("Thain")
+            with self._option():
                 self._token("Achilles")
             with self._option():
                 self._token("Adonis")

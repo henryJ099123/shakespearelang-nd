@@ -1,11 +1,10 @@
 [tool.poetry]
-name = "shakespearelang"
-version = "1.0.0"
-description = "An interpreter for the Shakespeare Programming Language."
-authors = ["Zeb Burke-Conte <zebburkeconte@gmail.com>"]
+name = "shakespearelang-nd"
+version = "0.1.0"
+description = "A small fork of the interpreter for the Shakespeare Programming Language."
+authors = ["Henry Jochaniewicz <henryjochan@gmail.com>"]
 readme = "README.rst"
-repository = "http://github.com/zmbc/shakespearelang"
-homepage = "http://shakespearelang.com"
+repository = "https://github.com/henryJ099123/shakespearelang-nd.git"
 license = "MIT"
 classifiers = [
   "Development Status :: 5 - Production/Stable",

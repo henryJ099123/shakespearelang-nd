@@ -89,3 +89,6 @@ ENV/
 
 site
 profilestats
+
+*.swp
+.DS_Store
